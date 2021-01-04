@@ -1,1 +1,0 @@
-This page has moved to [Boost Google Summer of Code 2020](https://github.com/boostorg/wiki/wiki/Google-Summer-of-Code%3A-2020).
